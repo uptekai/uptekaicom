@@ -7,8 +7,8 @@ UpTek AI is a hands-on automation studio. We don't sell AI hype — we deliver m
 ## Pages
 
 - [Home](/): Overview of UpTek AI, services, results, FAQ, and how to book a free consultation.
-- [Privacy Policy](/privacy): How UpTek AI collects, uses, and protects personal information.
-- [Terms of Service](/terms): Terms governing use of UpTek AI services and website.
+- [Privacy Policy](/privacy/): How UpTek AI collects, uses, and protects personal information.
+- [Terms of Service](/terms/): Terms governing use of UpTek AI services and website.
 
 ## Optional
 

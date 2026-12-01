@@ -13,13 +13,13 @@ const Privacy = () => {
           name="description"
           content="Read the UpTek AI Privacy Policy: how we collect, use, store, and protect your personal information when you visit uptekai.com or engage our services."
         />
-        <link rel="canonical" href="https://uptekai.com/privacy" />
+        <link rel="canonical" href="https://uptekai.com/privacy/" />
         <meta property="og:title" content="Privacy Policy — UpTek AI" />
         <meta
           property="og:description"
           content="How UpTek AI collects, uses, and protects personal information."
         />
-        <meta property="og:url" content="https://uptekai.com/privacy" />
+        <meta property="og:url" content="https://uptekai.com/privacy/" />
       </Helmet>
       <Navbar />
       <main className="container mx-auto px-6 pt-32 pb-20 max-w-3xl">

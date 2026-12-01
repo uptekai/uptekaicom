@@ -13,13 +13,13 @@ const Terms = () => {
           name="description"
           content="Read the UpTek AI Terms of Service: the terms governing use of our website, consultations, and automation services."
         />
-        <link rel="canonical" href="https://uptekai.com/terms" />
+        <link rel="canonical" href="https://uptekai.com/terms/" />
         <meta property="og:title" content="Terms of Service — UpTek AI" />
         <meta
           property="og:description"
           content="Terms governing use of UpTek AI services and website."
         />
-        <meta property="og:url" content="https://uptekai.com/terms" />
+        <meta property="og:url" content="https://uptekai.com/terms/" />
       </Helmet>
       <Navbar />
       <main className="container mx-auto px-6 pt-32 pb-20 max-w-3xl">

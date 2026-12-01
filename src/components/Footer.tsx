@@ -21,8 +21,8 @@ const Footer = () => {
             <div className="space-y-3">
               <a href="#services" className="block text-sm text-muted-foreground hover:text-foreground transition-colors">Services</a>
               <a href="#about" className="block text-sm text-muted-foreground hover:text-foreground transition-colors">About</a>
-              <Link to="/terms" className="block text-sm text-muted-foreground hover:text-foreground transition-colors">Terms of Service</Link>
-              <Link to="/privacy" className="block text-sm text-muted-foreground hover:text-foreground transition-colors">Privacy Policy</Link>
+              <Link to="/terms/" className="block text-sm text-muted-foreground hover:text-foreground transition-colors">Terms of Service</Link>
+              <Link to="/privacy/" className="block text-sm text-muted-foreground hover:text-foreground transition-colors">Privacy Policy</Link>
             </div>
           </div>
 
@@ -49,8 +49,8 @@ const Footer = () => {
             © {new Date().getFullYear()} UpTek AI. All rights reserved.
           </p>
           <div className="flex gap-6">
-            <Link to="/terms" className="text-xs text-muted-foreground hover:text-foreground transition-colors">Terms</Link>
-            <Link to="/privacy" className="text-xs text-muted-foreground hover:text-foreground transition-colors">Privacy</Link>
+            <Link to="/terms/" className="text-xs text-muted-foreground hover:text-foreground transition-colors">Terms</Link>
+            <Link to="/privacy/" className="text-xs text-muted-foreground hover:text-foreground transition-colors">Privacy</Link>
           </div>
         </div>
       </div>
